@@ -1,0 +1,105 @@
+{
+  "name": "Pragash Ecological Greenway Foundation",
+  "shortName": "Pragash Foundation",
+  "url": "https://pragashfoundation.org",
+  "contact": {
+    "address": "New Colony, Dak Bunglow Road, Bettiah, West Champaran, Bihar-845438 (India)",
+    "mapQuery": "Dak Bunglow Road, Bettiah, West Champaran, Bihar-845438",
+    "mobile": "+91 9430826999",
+    "phone": "06254-246999",
+    "email": "hellopragashfoundation@gmail.com"
+  },
+  "socials": {
+    "facebook": "https://www.facebook.com/pragashfoundation/",
+    "instagram": "https://www.instagram.com/pragashfoundation/",
+    "whatsapp": "https://www.whatsapp.com/channel/0029Va55FsZ5PO0scsqlbF3t",
+    "youtube": "https://www.youtube.com/@pragashfoundation"
+  },
+  "nav": {
+    "primary": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us/"
+      },
+      {
+        "label": "Get Involved",
+        "children": [
+          {
+            "label": "Volunteer",
+            "href": "/volunteer/"
+          },
+          {
+            "label": "Events",
+            "href": "/events/"
+          },
+          {
+            "label": "Donate",
+            "href": "/donate/"
+          }
+        ]
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery/"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ],
+    "cta": {
+      "label": "Donate Now",
+      "href": "/donate/"
+    },
+    "footer": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about-us/"
+      },
+      {
+        "label": "Events",
+        "href": "/events/"
+      },
+      {
+        "label": "Gallery",
+        "href": "/gallery/"
+      },
+      {
+        "label": "Donate",
+        "href": "/donate/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "FAQ",
+        "href": "/faq/"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy/"
+      }
+    ]
+  },
+  "bank": {
+    "bank": "Punjab National Bank",
+    "accountName": "Pragash Ecological Greenway Foundation",
+    "accountNumber": "9911002100000997",
+    "accountType": "Current Account",
+    "ifsc": "PUNB0991100",
+    "branchAddress": "Supriya Road, Bettiah(Bihar) - 845438"
+  }
+}

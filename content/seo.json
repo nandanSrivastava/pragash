@@ -1,0 +1,66 @@
+{
+  "_note": "Hand-written search and social copy, one entry per page. Titles get \" | Pragash Foundation\" appended (except home), so keep them under ~40 characters (home under ~60) and descriptions under ~160 so search results don't cut them off. `photo` is cropped to a 1200x630 share image by `bun run og` (written to public/og/<key>.jpg).",
+  "siteTitle": "Pragash Foundation: Tree Plantation NGO in Bettiah, Bihar",
+  "pages": {
+    "home": {
+      "path": "/",
+      "title": "Pragash Foundation: Tree Plantation NGO in Bettiah, Bihar",
+      "description": "Pragash Ecological Greenway Foundation plants trees in memory of India’s freedom fighters and runs environment workshops in West Champaran, Bihar.",
+      "photo": "/images/gallery/archive/img-8290-scaled.jpg"
+    },
+    "about": {
+      "path": "/about-us/",
+      "title": "About Us: Plant, Planet, Patriotism",
+      "description": "How a 2007 campaign for the 150th anniversary of 1857 became Pragash Ecological Greenway Foundation: our trustee’s message, mission, vision and objectives.",
+      "photo": "/images/gallery/archive/dsc-3336-scaled.jpg"
+    },
+    "donate": {
+      "path": "/donate/",
+      "title": "Donate to Plant Trees: 80G Tax Benefit",
+      "description": "Donate to Pragash Foundation by bank transfer, UPI or cheque to fund saplings and workshops in Bihar. Indian donors get a 50% tax exemption under section 80G.",
+      "photo": "/images/gallery/archive/dscn4320-scaled.jpg"
+    },
+    "volunteer": {
+      "path": "/volunteer/",
+      "title": "Volunteer for Tree Plantation in Bihar",
+      "description": "Join Pragash Foundation’s plantation workshops in Bettiah and West Champaran: plant saplings, talk to students and help organise drives. Sign up online.",
+      "photo": "/images/gallery/archive/samir-066-scaled.jpg"
+    },
+    "events": {
+      "path": "/events/",
+      "title": "Plantation Workshops in West Champaran",
+      "description": "Pragash Foundation’s regular programmes: school plantations, environmental education and plantation workshops in Bagaha, Valmikinagar and Bettiah.",
+      "photo": "/images/gallery/archive/dscn2756-scaled.jpg"
+    },
+    "gallery": {
+      "path": "/gallery/",
+      "title": "Photo Gallery: Plantation Drives",
+      "description": "Photos of Pragash Foundation’s tree plantation drives, environment workshops and ceremonies in Bihar, plus our 80G and 12AA registration certificates.",
+      "photo": "/images/gallery/archive/img-20190317-wa0186.jpg"
+    },
+    "blog": {
+      "path": "/blog/",
+      "title": "Blog: Trees, Nature and Patriotism",
+      "description": "Stories and notes from Pragash Foundation on planting trees, protecting the environment and honouring India’s freedom fighters.",
+      "photo": "/images/gallery/archive/100-5991-scaled.jpg"
+    },
+    "contact": {
+      "path": "/contact/",
+      "title": "Contact Us in Bettiah, Bihar",
+      "description": "Call +91 9430826999, email or visit Pragash Ecological Greenway Foundation at New Colony, Dak Bunglow Road, Bettiah, West Champaran, Bihar 845438.",
+      "photo": "/images/gallery/archive/img-1489-scaled.jpg"
+    },
+    "faq": {
+      "path": "/faq/",
+      "title": "FAQ: Donations, 80G and Volunteering",
+      "description": "Answers about donating to Pragash Foundation, 80G tax exemption and receipts, how donations are used, volunteering and dedicating a sapling in someone’s name.",
+      "photo": "/images/gallery/archive/dscn5142-scaled.jpg"
+    },
+    "privacy": {
+      "path": "/privacy-policy/",
+      "title": "Privacy Policy",
+      "description": "How Pragash Ecological Greenway Foundation collects, uses and protects the personal information you share through this website.",
+      "photo": "/images/gallery/archive/100-5998-scaled.jpg"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Planting saplings on schools",
+    "month": "Jan",
+    "day": 15,
+    "year": null,
+    "time": "8:00 am - 12:30 pm",
+    "location": "Bagaha",
+    "description": null
+  },
+  {
+    "title": "Environmental Education",
+    "month": "Feb",
+    "day": 27,
+    "year": null,
+    "time": "10:00 am - 2:30 pm",
+    "location": "Bagaha",
+    "description": null
+  },
+  {
+    "title": "Plantation workshop",
+    "month": "Mar",
+    "day": 22,
+    "year": null,
+    "time": "8:00 am - 12:30 pm",
+    "location": "Valmikinagar",
+    "description": null
+  },
+  {
+    "title": "Clean environment",
+    "month": "Apr",
+    "day": 10,
+    "year": null,
+    "time": "10:00 am - 2:30 pm",
+    "location": "Bettiah",
+    "description": null
+  }
+]

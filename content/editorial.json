@@ -1,0 +1,261 @@
+{
+  "_note": "Hand-written copy for the site: hero, programmes, timeline, page intros. Every claim comes from the foundation's own material (old site, trustee message, donation poster).",
+  "hero": {
+    "headlineLines": [
+      "चम्पारण:",
+      "सत्याग्रह भी,",
+      "हरिताग्रह भी"
+    ],
+    "gloss": "Champaran, the land of satyagraha, is also the land of haritagraha: an insistence on green.",
+    "text": "Since 2007, the 150th anniversary of 1857, we have held environment workshops in public places across West Champaran and planted saplings in memory of India’s freedom fighters, martyrs and armed forces.",
+    "photo": "/images/gallery/archive/img-8290-scaled.jpg",
+    "photoAlt": "Volunteers kneel together to plant a sapling",
+    "primary": {
+      "label": "Donate",
+      "href": "/donate/"
+    },
+    "secondary": {
+      "label": "Volunteer with us",
+      "href": "/volunteer/"
+    },
+    "kicker": "Plant, Planet, Patriotism. Since 2007."
+  },
+  "about": {
+    "title": "Pragash means illumination at dawn",
+    "photo": "/images/gallery/archive/dsc-0238-scaled.jpg",
+    "photoAlt": "A sapling presented to guests on stage at a medical conference in Bettiah",
+    "caption": "A sapling instead of a bouquet, at a conference in Bettiah",
+    "plants": {
+      "title": "What we plant",
+      "text": "Species with meaning: Rudraksh, medicinal plants, and the Champa, the tree that gave Champaran its name."
+    }
+  },
+  "timeline": {
+    "title": "From 1857 to 2057",
+    "intro": "Every plantation is tied to a date in India’s freedom struggle. The work began on one anniversary and is aimed at another.",
+    "items": [
+      {
+        "year": "1857",
+        "title": "India’s First War of Independence",
+        "text": "The uprising whose fighters and martyrs every Pragash plantation is dedicated to."
+      },
+      {
+        "year": "2007",
+        "title": "The first workshop",
+        "text": "On 2 December, the 150th anniversary year, the Plant, Planet and Patriotism campaign holds its first workshop and plants its first saplings."
+      },
+      {
+        "year": "2018",
+        "title": "Registered as a foundation",
+        "text": "The campaign becomes Pragash Ecological Greenway Foundation, a trust under the Indian Trusts Act, 1882."
+      },
+      {
+        "year": "Today",
+        "title": "Thousands of trees standing",
+        "text": "More than 1,000 workshops and 200 initiatives, with saplings planted across India and in neighbouring Nepal now grown into trees."
+      },
+      {
+        "year": "2057",
+        "title": "The 200th anniversary",
+        "text": "Our goal for the bicentenary of 1857: an India with 33% forest cover, controlled pollution and balanced use of natural resources."
+      }
+    ]
+  },
+  "help": {
+    "title": "Three ways to take part",
+    "volunteer": {
+      "title": "Volunteer at a workshop",
+      "text": "Help us set up, plant and talk to people at our workshops in schools, colleges and public places. Over 300 people already have.",
+      "photo": "/images/gallery/archive/img-8290-scaled.jpg",
+      "photoAlt": "Volunteers kneel together to plant a sapling",
+      "cta": {
+        "label": "Sign up to volunteer",
+        "href": "/volunteer/"
+      }
+    },
+    "donate": {
+      "title": "Donate saplings and tools",
+      "text": "Your donation buys saplings, tools and workshop materials. Indian donors get a 50% tax exemption under section 80G.",
+      "cta": {
+        "label": "Donate",
+        "href": "/donate/"
+      }
+    },
+    "partner": {
+      "title": "Host a workshop",
+      "text": "Schools, colleges, associations and armed-forces units have hosted Pragash workshops. Bring one to yours.",
+      "photo": "/images/gallery/archive/dsc-6479-scaled.jpg",
+      "photoAlt": "A sapling handed over at an association’s annual conference",
+      "cta": {
+        "label": "Get in touch",
+        "href": "/contact/"
+      }
+    }
+  },
+  "field": {
+    "title": "From the field",
+    "text": "Workshops open with a lamp lit before portraits of freedom fighters, and close with every guest planting a sapling.",
+    "photos": [
+      {
+        "src": "/images/gallery/archive/100-5991-scaled.jpg",
+        "alt": "Schoolchildren and elders planting saplings together"
+      },
+      {
+        "src": "/images/gallery/archive/img-20190317-wa0186.jpg",
+        "alt": "Women in traditional red dress holding saplings at a cultural event"
+      },
+      {
+        "src": "/images/gallery/archive/dscn2756-scaled.jpg",
+        "alt": "Students in uniform with guests at a plantation workshop"
+      },
+      {
+        "src": "/images/gallery/archive/img-20230528-wa0041.jpg",
+        "alt": "A group gathered around a newly planted tree in a garden"
+      },
+      {
+        "src": "/images/gallery/archive/img-20191108-wa0041.jpg",
+        "alt": "Guests bend to plant a sapling at a workshop"
+      }
+    ],
+    "cta": {
+      "label": "See the gallery",
+      "href": "/gallery/"
+    }
+  },
+  "closing": {
+    "title": "Plant one in their memory",
+    "text": "A sapling planted for a freedom fighter, a martyr or someone you love. Tell us the name and we’ll send you the tree’s location.",
+    "primary": {
+      "label": "Donate a sapling",
+      "href": "/donate/"
+    },
+    "secondary": {
+      "label": "Read the FAQ",
+      "href": "/faq/"
+    },
+    "photo": "/images/gallery/archive/img-20191108-wa0035.jpg",
+    "photoAlt": "A volunteer waters a freshly planted sapling while others look on"
+  },
+  "footer": {
+    "line": "Plant, Planet, Patriotism. A campaign since 2 December 2007, and a registered trust since 2018."
+  },
+  "pages": {
+    "about": {
+      "lead": "A campaign that began with one workshop on the 150th anniversary of 1857, and has planted in the memory of India’s freedom fighters ever since."
+    },
+    "donate": {
+      "lead": "Every rupee goes to saplings, tools and workshops. Indian donors can claim a 50% tax exemption under section 80G."
+    },
+    "volunteer": {
+      "lead": "Workshops need people to set up, plant and talk to the public. Tell us where you are and we’ll call you before the next one."
+    },
+    "events": {
+      "lead": "Our regular programmes in West Champaran. To join one, call +91 9430826999 or send us a message."
+    },
+    "gallery": {
+      "lead": "Plantation drives, workshops and ceremonies from 2011 to today, plus our registration certificates."
+    },
+    "blog": {
+      "lead": "Notes from the campaign."
+    },
+    "contact": {
+      "lead": "Call, write or visit us in Bettiah."
+    },
+    "faq": {
+      "lead": "Donations, receipts, tax exemption, volunteering and dedicating a sapling."
+    }
+  },
+  "announcement": {
+    "text": "Donations to Pragash are 50% tax-exempt under section 80G.",
+    "cta": {
+      "label": "Donate",
+      "href": "/donate/"
+    },
+    "short": "50% tax exemption under section 80G."
+  },
+  "intro": {
+    "title": "Every sapling is planted for someone who gave their life for India",
+    "text": "Pragash, meaning illumination at dawn, began as one person’s campaign on the 150th anniversary of 1857. Each workshop opens with a lamp lit before portraits of freedom fighters and closes with the guests planting saplings dedicated to them.",
+    "cta": {
+      "label": "About the foundation",
+      "href": "/about-us/"
+    }
+  },
+  "programmes": {
+    "title": "What we do",
+    "intro": "Workshops on protecting the environment, held in public places, each followed by a plantation.",
+    "items": [
+      {
+        "title": "Plantations in memory",
+        "text": "Saplings planted by the guests themselves, each dedicated to a freedom fighter, a martyr or a soldier.",
+        "photo": "/images/gallery/archive/dscn4585-scaled.jpg",
+        "photoAlt": "Guests planting a row of saplings in a field",
+        "href": "/gallery/"
+      },
+      {
+        "title": "Environment workshops",
+        "text": "Talks on pollution, water and forest cover in public places across West Champaran.",
+        "photo": "/images/gallery/archive/dsc-3238-scaled.jpg",
+        "photoAlt": "Guests in front of a Pragash workshop banner",
+        "href": "/events/"
+      },
+      {
+        "title": "Schools and colleges",
+        "text": "Students plant saplings and learn why the trees around them matter.",
+        "photo": "/images/gallery/archive/dscn2756-scaled.jpg",
+        "photoAlt": "Students in uniform with guests at a plantation workshop",
+        "href": "/volunteer/"
+      },
+      {
+        "title": "With the armed forces",
+        "text": "Plantations with armed-forces units, honouring those who guard our borders.",
+        "photo": "/images/gallery/archive/dsc03083-scaled.jpg",
+        "photoAlt": "Soldiers and guests planting a sapling together",
+        "href": "/gallery/"
+      }
+    ]
+  },
+  "quote": {
+    "lang": "sa",
+    "text": "माता भूमिः पुत्रोऽहं पृथिव्याः",
+    "translation": "The Earth is my mother, and I am her child.",
+    "source": "Atharva Veda, Bhumi Sukta"
+  },
+  "trust": {
+    "title": "Registered and tax-exempt",
+    "items": [
+      "Registered trust under the Indian Trusts Act, 1882",
+      "50% tax exemption under section 80G",
+      "Registered under section 12AA"
+    ],
+    "cta": {
+      "label": "See the certificates",
+      "href": "/gallery/#certificates"
+    }
+  },
+  "news": {
+    "title": "From the blog",
+    "cta": {
+      "label": "All posts",
+      "href": "/blog/"
+    }
+  },
+  "stats": [
+    {
+      "value": "2007",
+      "label": "Planting since"
+    },
+    {
+      "value": "1,000+",
+      "label": "Workshops held"
+    },
+    {
+      "value": "200+",
+      "label": "Initiatives"
+    },
+    {
+      "value": "300+",
+      "label": "Volunteers"
+    }
+  ]
+}

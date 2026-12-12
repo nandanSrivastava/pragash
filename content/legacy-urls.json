@@ -1,0 +1,106 @@
+{
+  "redirects": [
+    {
+      "source": "/home-2",
+      "destination": "/"
+    },
+    {
+      "source": "/home",
+      "destination": "/"
+    },
+    {
+      "source": "/event-list",
+      "destination": "/events/"
+    },
+    {
+      "source": "/event-detail",
+      "destination": "/events/"
+    },
+    {
+      "source": "/campaign-list",
+      "destination": "/donate/"
+    },
+    {
+      "source": "/campaign-detail",
+      "destination": "/donate/"
+    },
+    {
+      "source": "/charity-to-education-for-needy",
+      "destination": "/blog/a-tree-for-future/"
+    },
+    {
+      "source": "/rise-to-uplift-social-disaster",
+      "destination": "/blog/save-the-planet-for-future-generations/"
+    },
+    {
+      "source": "/make-a-difference-in-families",
+      "destination": "/blog/contribute-to-nature/"
+    },
+    {
+      "source": "/donate-and-sponser-to-poor-people",
+      "destination": "/blog/donate-few-hours-for-nature/"
+    },
+    {
+      "source": "/donate-to-reduce-poverty",
+      "destination": "/blog/"
+    },
+    {
+      "source": "/educate-the-future-generation",
+      "destination": "/blog/"
+    }
+  ],
+  "gone": [
+    "/1418-2",
+    "/__trashed",
+    "/casino-vavada",
+    "/christian-horner-ringing-up-all-f1-owner-because-the-three-communities-crack-silence-on-the-old-boyfriend-red-colored-bull-chiefs-come-back-area",
+    "/der-einfluss-des-nils-auf-alte-schatze-und-moderne-spiele",
+    "/die-rolle-von-bonusangeboten-beim-kostenlosen-spiel-was-ist-moglich",
+    "/discover-de-france-gambling-preview-selections-forecasts-possibility-to-own-golf-de-saint-nom-la-breteche",
+    "/energybet-casino-gambling-enterprise-2025-pro-user-analysis",
+    "/estanozolol-espana-4",
+    "/faktoren-die-bei-der-auswahl-eines-vertrauenswurdigen-online-casinos-ohne-lizenz-zu-beachten-sind",
+    "/get-the-best-of-all-things-during-the-jackpot-urban-nv-casino-area-local-casino",
+    "/herausforderungen-und-losungen-bei-hohen-einsatzen-im-casino-ohne-limit",
+    "/how-games-reflect-human-behavior-and-choices-2025",
+    "/hur-sannolikheter-paverkar-vara-vardagsbeslut-och-framtidsutsikter",
+    "/if-you-wish-to-complete-your-profit-losings-mode-to-own-2024-simply-log-into-your-professionals-bar-nv-casino-membership",
+    "/il-ruolo-degli-alberi-nelle-scelte-casuali-e-nelle-decisioni-quotidiane",
+    "/jak-rozgrywki-odzwierciedlaja-psychologie-nagrod-na-przykladzie-egypt-fire",
+    "/kritische-bewertung-wie-sicher-sind-die-neuesten-paysafecard-casinos-wirklich",
+    "/l-effet-apaisant-du-bleu-ciel-et-la-metamorphose-culturelle-en-france",
+    "/la-transparence-dans-les-jeux-numeriques-l-exemple-de-chicken-road-2-0",
+    "/les-mysteres-de-la-chance-le-cas-de-le-zeus-et-ses-symboles",
+    "/les-symboles-de-fruits-dans-l-histoire-des-jeux-de-hasard-en-france",
+    "/maitrise-avancee-de-la-segmentation-d-audience-facebook-techniques-pointues-processus-detailles-et-cas-pratiques-pour-une-precision-optimale",
+    "/mielen-ja-tekoalyn-oppimisen-salaisuudet-suomessa",
+    "/mobile-casinos-mit-skrill-vorteile-und-nutzungstipps",
+    "/nutzerberichte-erfahrungen-von-high-rayern-bei-casino-ohne-limit-und-deren-tipps",
+    "/online-nv-casino-game-choices-harbors-blackjack-and-table-games",
+    "/pokerdom-casino",
+    "/qbet-vs-katana-spin-and-rewrite-comparing-game-variety-and-player-experience",
+    "/schritt-fur-schritt-anleitung-sichere-registrierung-in-einer-online-casino-plattform",
+    "/skrill-und-datenschutz-was-casino-spieler-wissen-sollten",
+    "/so-funktioniert-die-registrierung-bei-casinos-ohne-oasis-mit-paysafecard",
+    "/the-role-of-symmetry-in-nature-s-hidden-mathematical-languages",
+    "/tipps-fur-die-schnelle-registrierung-und-kontoerstellung-in-top-casinos",
+    "/vavada-casino",
+    "/verborgene-funktionen-erweiterte-optionen-bei-paysafecard-im-online-casino-nutzen",
+    "/vergleich-casinos-ohne-sperrdatei-versus-regulare-anbieter-vor-und-nachteile",
+    "/warum-online-casino-ohne-lugas-fur-einsteiger-attraktiv-ist",
+    "/wie-du-die-besten-bonusbedingungen-bei-deutschen-online-casinos-erkennst",
+    "/wie-nutzerbewertungen-auf-sicherheitsaspekte-in-online-casinos-einfluss-nehmen-konnen",
+    "/__trashed",
+    "/shop",
+    "/cart",
+    "/checkout",
+    "/my-account",
+    "/product/:path*",
+    "/product-category/:path*",
+    "/category/:path*",
+    "/tag/:path*",
+    "/author/:path*",
+    "/feed",
+    "/comments/feed"
+  ]
+}

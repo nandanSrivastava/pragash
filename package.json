@@ -1,0 +1,34 @@
+{
+  "name": "pragash-foundation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "bun run scripts/check-content.ts && bun run scripts/image-dims.ts && next build",
+    "start": "next start",
+    "images": "bun run scripts/image-dims.ts",
+    "check:content": "bun run scripts/check-content.ts",
+    "typecheck": "tsc --noEmit",
+    "og": "bun run scripts/og-images.ts",
+    "google:setup": "bun run scripts/google-setup.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^1.91.0",
+    "marked": "^18.4.1",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2"
+  }
+}
